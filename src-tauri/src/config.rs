@@ -131,7 +131,7 @@ impl GameConfig {
   }
 
   pub fn update_seconds_played(&mut self, seconds: u64) -> &mut Self {
-    self.seconds_played += seconds;
+    self.seconds_played = self.seconds_played.saturating_add(seconds);
     self
   }
 }
