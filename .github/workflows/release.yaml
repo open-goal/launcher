@@ -176,6 +176,7 @@ jobs:
           TAURI_BUNDLER_NEW_APPIMAGE_FORMAT: true
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_KEY_PASSWORD }}
+          I_WANT_FAT_APPIMAGE: "1"
         with:
           args: "--verbose --config ./src-tauri/tauri.conf.release.json"
           # NOTE: so that we can use the experimental appimage stuff
