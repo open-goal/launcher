@@ -1,43 +1,43 @@
 {
-  "version": "2.11.2",
-  "notes": "{\"changes\":[{\"description\":\"Added music extraction toggle to decompiler options\",\"contributor\":\"Jakjm\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1038\"},{\"description\":\"bump msrv to 1.99\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1042\"},{\"description\":\"Bump the \\\"tauri\\\" group with 2 updates across multiple ecosystems\",\"contributor\":\"dependabot[bot]\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1043\"}]}",
-  "pub_date": "2026-10-09T18:20:53.703Z",
+  "version": "2.12.0",
+  "notes": "{\"changes\":[{\"description\":\"add: log launcher version on startup\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1044\"},{\"description\":\"update readme\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1045\"},{\"description\":\"ui: Improve `Get Support Package` button when installed fails\",\"contributor\":\"Noremac11800\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1047\"},{\"description\":\"ui: remove jak2 beta alert\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1050\"},{\"description\":\"Bump the \\\"tauri\\\" group with 2 updates across multiple ecosystems\",\"contributor\":\"dependabot[bot]\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1051\"},{\"description\":\"Propagate RPC errors, streamline workflows, etc\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1052\"},{\"description\":\"ui: style mod sources table to match versions table\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1053\"},{\"description\":\"ui: improve changelog update screen\",\"contributor\":\"Noremac11800\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1048\"},{\"description\":\"improve the download workflow\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1054\"},{\"description\":\"Bump the \\\"tauri\\\" group with 2 updates across multiple ecosystems\",\"contributor\":\"dependabot[bot]\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1057\"},{\"description\":\"prevent playtime overflow `saturating_add`\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1056\"},{\"description\":\"use fat appimage, allowing linux release workflow to work\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1059\"},{\"description\":\"update build workflow to set linux env var\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1060\"},{\"description\":\"fix: remove trailing YAML document separator from AppStream release metadata\",\"contributor\":\"trippjoe\",\"pullRequestUrl\":\"https://github.com/open-goal/launcher/pull/1061\"}]}",
+  "pub_date": "2026-12-12T20:10:34.279Z",
   "platforms": {
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2I4MEgxOXd0UG94NjdnZ0hYQTJoQy9jZ1IrUnRLQ2w3eHdtYzJIVElBcjJET1pDUE1HdEYvZTkvbkQyZXpydnBYSXBHN3p2c0lzVVdWTTNnMVlZSHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTY5MDIzCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTEuMgpQbitYUGYvUjJuaFduUVcwdlYrM3JBQXVUWmJPeElsM0h0TVdyeGZFdnhSU2J5WTlaSG9NWENiYlYwcjhBVTFKQS9oa3RydlprZGxHNDJTUm9NUElCQT09Cg==",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625750052"
-    },
-    "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2I4MEgxOXd0UG94NjdnZ0hYQTJoQy9jZ1IrUnRLQ2w3eHdtYzJIVElBcjJET1pDUE1HdEYvZTkvbkQyZXpydnBYSXBHN3p2c0lzVVdWTTNnMVlZSHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTY5MDIzCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTEuMgpQbitYUGYvUjJuaFduUVcwdlYrM3JBQXVUWmJPeElsM0h0TVdyeGZFdnhSU2J5WTlaSG9NWENiYlYwcjhBVTFKQS9oa3RydlprZGxHNDJTUm9NUElCQT09Cg==",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625750052"
-    },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1QwVGI0UGdETFZvVi9OSjVtQU8wZk1mZ0lsK044ak9Na29wakNZL2ZpRGsxWUZLb25KdzNaeHljU2h2cW1PaVpPRVY3RVM5c092bVhObHg1RlY1RGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTY5MjEwCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMS4yX2FtZDY0LkFwcEltYWdlLnRhci5negpzOFcxcmVJQjNieFNjUEh1MmF3VTN3aXgybmxUdFl6ZjdFVnprbDJ0eExUelpTSFhOM0JOMHF0aUlGS201UTIxWXlSZzcyTlMwNlNDRytNT0kveEVDdz09Cg==",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625757948"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2NpTXJYUFljbGs2SWpkc2ZORE82VkdUVXFMTnBjNDFOeENHVk9tWXFhTHptd1N4dEZwUkdNYStveTV4SW9FNWpHUnF3b1Zjbm1xRkJWMUxwWkNRY2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0Mjc1CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMi4wX2FtZDY0LkFwcEltYWdlLnRhci5negl2ZXJzaW9uOjIuMTIuMApmNjJNa1RpbytGVEVYQ2Q0eTlLQ3VXbUMwSHlKVDNmSVI2akdwb0ZUYjZzZzIyeEp0TWZTa1hoeUxWM2dnYWpKOVJuRUU5a0hsY3ZNaVk4eERJZ2VCdz09Cg==",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871510335"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2VPTUVTVjBkcFFZbGtDcVd2MytBOEhPVmJta3lXaE95bDlBVTR3NUl3QVMyVG9waXJ2RUNaL0phdElQNXQvWXFrZFliYU5Rb01pTnVqQTVkVlk3NHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTY5MjEwCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMS4yX2FtZDY0LkFwcEltYWdlCmJCRTRvUTc5Wk5ha1lXVjVuQSt0ZXo3WitBUDROekdrYWF3MkE3SWhraGFFTkkwYUZXRWc3KzViTmFKZzZ3QnNIalYwSnF3K285cWxaeVIvVTVpMERBPT0K",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625757715"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2F3ZGFVdHJ0S2loeXRUL1FERjdMYVJVVUorcGM5Ui9OcE0yRHo2aXNBTVJvUXEvN1I0SVNnUEV3VnIzenZJYXVTQTNSQTVNbi9jS1cva3JWSncwNXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0Mjc1CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMi4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246Mi4xMi4wCnMvVk5acXM4Z0JJRXhnN1JEeThMeUZlTjF0VkdTRFVhQ2VyejB1MDRsWFVSendpV0VabTU3cW9uK29ReVdiRlhuc0hBWjFpZkNrMUwrblNqOGNoTEN3PT0K",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871509984"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1J1aHdOT21rcXhHYWpjVGY4ZDloaC92ZStjZnpEZTJORlZFWHpUcWozZUozUjdROVdCZXJ3eFhJaCtBNWMrZ0RjdnoyeGVocEVYMHdKeHFaVzhVRmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTY5MjEwCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMS4yX2FtZDY0LmRlYgpWRDlDcFdWOGpBaGxsVGk3ZHRCV2lKS0xJZUU3ejZmQStWZlZoZUtKM2dVZ0Z2bUZHSXRxVy9GMm92M2NXMFpER25DUk4raGROK2NXUVkyckZuWlNBZz09Cg==",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625757639"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2RtaXF5YjNibCtsVVphM0k1dnBkdkhnNEN5T1dEbmQ1dHBNUVZSR0U0YS9PU1BGMTlCc1RZTVdFeEFXZEpGblU1MFU5K09adFpDMnVJalRkWVNhSWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0Mjc1CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMi4wX2FtZDY0LmRlYgl2ZXJzaW9uOjIuMTIuMApLMzJBbzl0U2U4Z1ZOQTArOUVZbk5BaXNNRkZPTjZiak9zbFNpQ3JQckFibHdvRzZneXNuTVZrTGVFQmUyTzZ5RWE5N3RQb0hXbDNoSzByRmpUMFlBUT09Cg==",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871509862"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1IxaURpc01DVHlVUy9EZWo2RmRzR2d3T0Evbi9WaFoyMEYwZ2ZvNkVZak1jMWwxQVFnUEZtTTNwRkpiU1FIbzVIOTQxa3Y4NXRHVEE3ZU8yNStHMVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTY5MjQ4CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMS4yX3g2NF9lbi1VUy5tc2kuemlwCXZlcnNpb246Mi4xMS4yCndiUWYxaXpKZHBnbW5ib0hRVGc1RjJPWXVjS1Nxc1pDOFVKc3ZuL28zM0VLVEhEYklYbFRmM25LUWZYdWMrU3hEeEtabHA3YUtYWGc4SWFvTmsrZkNRPT0K",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625759132"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1k2bVhlaVE4NHg3OW5UQ0hEN0R5K1BhUEdNODlFTEtqSXZ5ZkpKVkd4T25xUEp1WlVHOEFHaHJhTEMxWEZsa24yRTZFK3BqTDlSclFJRHg3bDN2SHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MzczCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMi4wX3g2NF9lbi1VUy5tc2kuemlwCXZlcnNpb246Mi4xMi4wCktCNDRUTEN3ZWl0blJSR0wzU1ZNZndiVlJJZzk0dDI4M0V3aWp0NksxUldtVkhWQWxpemxrdWNwR3dWZFdQMWFVVDRabFgyeDVPTDBXOU9lMCtQQUR3PT0K",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871515397"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1lVS1k2VXorRTlNRG1xTGxvVmFrMFdmNjBQSUpGVHB1NklYMlBLUDYvWjlwVHZyV1lxVjJhbjg5MFFMWTk2TzZTYTFUY0plVGh0a28wdzQweGJNQlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTY5MjQ4CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMS4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjExLjIKOE9EY1BxOGZKQlJ6Z0w2eDVZdmJZWTlYSzJpN0c3V3VsdzN3cnJWVUVvS1ZneFhtMWU3ejBVV2xlaXlZamd5K1RobDNab1EzWWZEYnhyYndoNEVuQ0E9PQo=",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625759044"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2MrdG5hRmdvV3RZSmVFM2NVd1ZMYWtPZzdPODZ4SHFocjRxWjExVGRycmFTZHVJajBGYWNvSVl6R1pFanRxcmpBK1dlNWZHTG5OQU9BNW9XbEpObGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MzczCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXJfMi4xMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjEyLjAKR3dzS000OHpMd0dCek5aZDB3STczYlJMRWsrSVVtRDNoMWIzNDhHMjliTFUwWk1KM1htc0Zob1ljRHFXL0xIZ1g5MjdtZUlNeFdIU2lNa0R0UFp4Q1E9PQo=",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871515279"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2NVRjZhVFkzNWNNNG1PZ3YzZXJCR0NHd3VLUGhRTHJ4RTFVUElNMlJ3RkQ0dFY2ZHFjaFJlZUZheDNoVFFIa1dsTi9rbGNHWFhQelhaSGROdFJ0RVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0NjI3CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTIuMAp2THJkM3pLSXN2V2pFQnZVZURuRzkrQ2V1ZXlqWWp0akVPVGZZU1BlVnlyWS8vV0VJdENBVUZEaC9iQ0NmeGxrTmNKcUNyejNkMW1rTVhZYzdPcC9Ddz09Cg==",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871529144"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT2NVRjZhVFkzNWNNNG1PZ3YzZXJCR0NHd3VLUGhRTHJ4RTFVUElNMlJ3RkQ0dFY2ZHFjaFJlZUZheDNoVFFIa1dsTi9rbGNHWFhQelhaSGROdFJ0RVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0NjI3CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTIuMAp2THJkM3pLSXN2V2pFQnZVZURuRzkrQ2V1ZXlqWWp0akVPVGZZU1BlVnlyWS8vV0VJdENBVUZEaC9iQ0NmeGxrTmNKcUNyejNkMW1rTVhZYzdPcC9Ddz09Cg==",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871529144"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1lFU1Fla1RUU1libVJjTkRQUFJHeE9tLytGQ3Z5SndtamxxamlyMHl3Yk1hLzFOMDRTL21sTHNkaHljbmZwdWVoSnk1YTNzQU5WZzdJeEp3bjhsa0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTcwMDQ4CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTEuMgowZS9hZzNxQWhBVVdDTTFDZkVwcUtNUzNFTUlQYk9oekZka0dzeEYydzF6T3RNbTkrVWRqWmRJREtVSGJuNWJuODFLaU90TTQ1aURlMk9sSHBFSytCZz09Cg==",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625789954"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1lZRTgwMHR6VWo2alJZZHJEOENRNzNlcmFFMEt1VzdLVTN0V2d0QlNyZzNWU2F1VDFOZWUzRkl2ajJ5KzgzcHVtbFIxZG5lbUx6U1RRQWdFNzhtbXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA2MjIzCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTIuMApGYjkzVXpha2x4dW56K0pISkwyazVuQ2pLSGNpM3lJS3RIZzljMGpkY0VUVFJIRWxNVjlHOXppY2dOLzNOTVNjNEtzRjZZNkc0OXQzV3JUSEpxL3dBdz09Cg==",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871612701"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1lFU1Fla1RUU1libVJjTkRQUFJHeE9tLytGQ3Z5SndtamxxamlyMHl3Yk1hLzFOMDRTL21sTHNkaHljbmZwdWVoSnk1YTNzQU5WZzdJeEp3bjhsa0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTcwMDQ4CWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTEuMgowZS9hZzNxQWhBVVdDTTFDZkVwcUtNUzNFTUlQYk9oekZka0dzeEYydzF6T3RNbTkrVWRqWmRJREtVSGJuNWJuODFLaU90TTQ1aURlMk9sSHBFSytCZz09Cg==",
-      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/625789954"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1FRci9NckROT1lZRTgwMHR6VWo2alJZZHJEOENRNzNlcmFFMEt1VzdLVTN0V2d0QlNyZzNWU2F1VDFOZWUzRkl2ajJ5KzgzcHVtbFIxZG5lbUx6U1RRQWdFNzhtbXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA2MjIzCWZpbGU6T3BlbkdPQUwtTGF1bmNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuMTIuMApGYjkzVXpha2x4dW56K0pISkwyazVuQ2pLSGNpM3lJS3RIZzljMGpkY0VUVFJIRWxNVjlHOXppY2dOLzNOTVNjNEtzRjZZNkc0OXQzV3JUSEpxL3dBdz09Cg==",
+      "url": "https://api.github.com/repos/open-goal/launcher/releases/assets/871612701"
     }
   }
 }
