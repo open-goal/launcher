@@ -2,6 +2,7 @@
   import { getFurthestGameMilestone } from "$lib/rpc/game";
   import jak2Background from "$assets/images/background-jak2.webp";
   import jak3Background from "$assets/images/background-jak3.webp";
+  import jakxBackground from "$assets/images/background-jakx.webp";
   import coverArtPlaceholder from "$assets/images/mod-coverart-placeholder.webp";
   import { getLocalModThumbnailBase64 } from "$lib/rpc/features";
   import { appDataDir, join } from "@tauri-apps/api/path";
@@ -148,6 +149,20 @@
     {:else}
       <!-- svelte-ignore a11y_missing_attribute -->
       <img class={style} src={jak3Background} />
+    {/if}
+  {:else if activeGame === "jakx"}
+    {#if bgVideo}
+      <video
+        class={style}
+        class:grayscale={!isInstalled}
+        src={bgVideo}
+        autoplay
+        muted
+        loop
+      ></video>
+    {:else}
+      <!-- svelte-ignore a11y_missing_attribute -->
+      <img class={style} src={jakxBackground} />
     {/if}
   {/if}
 {/if}
