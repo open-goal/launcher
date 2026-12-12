@@ -2,6 +2,7 @@
   import logoJak1 from "$assets/images/jak-tpl.webp";
   import logoJak2 from "$assets/images/jak-2.webp";
   import logoJak3 from "$assets/images/jak-3.webp";
+  import logoJakx from "$assets/images/jak-x.webp";
   import logoMods from "$assets/images/mods.webp";
   import IconCog from "~icons/mdi/cog";
   import { Tooltip } from "flowbite-svelte";
@@ -98,6 +99,29 @@
       </button>
       <Tooltip triggeredBy="#jak3" placement="right" type="dark">
         {$_("gameName_jak3")}
+      </Tooltip>
+    </li>
+
+    <li class="relative flex w-full justify-center">
+      {#if route.pathname.startsWith("/jakx")}
+        <div
+          class="absolute -left-2 top-1/2 h-8 w-0.75 -translate-y-1/2 rounded-r bg-orange-500"
+        ></div>
+      {/if}
+      <button
+        id="jakx"
+        class={getNavItemStyle("/jakx")}
+        onclick={async () => {
+          navigate(`/:game_name/`, {
+            params: { game_name: "jakx" },
+          });
+        }}
+        {disabled}
+      >
+        <img src={logoJakx} alt="Jak X" aria-label="Jak X" />
+      </button>
+      <Tooltip triggeredBy="#jakx" placement="right" type="dark">
+        {$_("gameName_jakx")}
       </Tooltip>
     </li>
 
