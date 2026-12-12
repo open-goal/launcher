@@ -345,7 +345,7 @@ pub async fn does_active_tooling_version_support_game(
     SupportedGame::Jak1 => true,
     SupportedGame::Jak2 => tooling_version >= Version::new(0, 2, 0),
     SupportedGame::Jak3 => tooling_version >= Version::new(0, 3, 0),
-    SupportedGame::JakX => false,
+    SupportedGame::JakX => tooling_version >= Version::new(0, 4, 0),
   };
 
   return Ok(supported);
