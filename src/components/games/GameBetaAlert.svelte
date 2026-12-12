@@ -11,10 +11,10 @@
   dismissable
   onclick={() => setHideBetaAlerts(true)}
 >
-  {#if activeGame === "jak2"}
-    <span class="font-bold">{$_("gameControls_beta_headerA")}</span>
-  {:else}
+  {#if activeGame === "jak3"}
     <span class="font-bold">{$_("gameControls_beta_headerA_jak3")}</span>
+  {:else}
+    <span class="font-bold">{$_("gameControls_beta_headerA_jakx")}</span>
   {/if}
   <em>{$_("gameControls_beta_headerB")}</em>
   <ul>
