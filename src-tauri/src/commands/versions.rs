@@ -2,7 +2,11 @@ use tracing::instrument;
 
 use crate::{
   config::LauncherConfig,
-  util::{file::delete_dir, network::download_file, tar::extract_and_delete_archive},
+  util::{
+    file::{create_dir, delete_dir},
+    network::download_file,
+    tar::extract_and_delete_archive,
+  },
 };
 
 use super::CommandError;
@@ -33,6 +37,7 @@ pub async fn download_version(
     .join(&version_folder);
   let dest_dir = versions_dir.join(&version);
 
+  create_dir(&versions_dir)?;
   let staging = tempfile::tempdir_in(&versions_dir)?;
 
   #[cfg(windows)]
