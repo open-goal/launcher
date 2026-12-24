@@ -13,10 +13,11 @@
 >
   {#if activeGame === "jak3"}
     <span class="font-bold">{$_("gameControls_beta_headerA_jak3")}</span>
+    <em>{$_("gameControls_beta_headerB")}</em>
   {:else}
     <span class="font-bold">{$_("gameControls_beta_headerA_jakx")}</span>
+    <em>{$_("gameControls_beta_headerB_jakx")}</em>
   {/if}
-  <em>{$_("gameControls_beta_headerB")}</em>
   <ul>
     <li>
       {$_("gameControls_beta_issueTracker_linkPreText")}

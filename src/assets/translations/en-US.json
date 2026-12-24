@@ -220,6 +220,7 @@
   "gameControls_beta_headerA_jak3": "Jak 3 is in Beta!",
   "gameControls_beta_headerA_jakx": "Jak X is in Beta!",
   "gameControls_beta_headerB": "You will encounter minor bugs and instability.",
+  "gameControls_beta_headerB_jakx": "You will encounter minor bugs and instability. Online Multiplayer is NOT available.",
   "gameControls_beta_issueTracker_linkPreText": "For a list of all known issues, see",
   "gameControls_beta_issueTracker_linkText": "here",
   "gameControls_beta_bugReport_linkPreText": "To submit a non-duplicate bug report, see",
