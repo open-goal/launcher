@@ -615,14 +615,11 @@ impl LauncherConfig {
     let dst_dir = install_dir.join("active").join("bin");
     create_dir(&dst_dir)?;
 
-    for binary in ["gk", "extractor", "goalc"] {
-      let binary = if cfg!(windows) {
-        format!("{binary}.exe")
-      } else {
-        binary.to_string()
-      };
-
-      std::fs::copy(src_dir.join(&binary), dst_dir.join(&binary))?;
+    for entry in src_dir.read_dir()? {
+      let entry = entry?;
+      if entry.file_type()?.is_file() {
+        std::fs::copy(entry.path(), dst_dir.join(entry.file_name()))?;
+      }
     }
 
     Ok(())
