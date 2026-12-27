@@ -9,7 +9,7 @@
   rounded={false}
   class="bg-white dark:bg-slate-900 border-t-4 text-red-400"
   dismissable
-  onclick={() => setHideBetaAlerts(true)}
+  onclose={() => setHideBetaAlerts(true)}
 >
   {#if activeGame === "jak3"}
     <span class="font-bold">{$_("gameControls_beta_headerA_jak3")}</span>
