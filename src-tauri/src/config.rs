@@ -549,18 +549,14 @@ impl LauncherConfig {
 
   pub fn ensure_active_binaries_exist(&self) -> Result<()> {
     let install_dir = self.install_dir()?;
+    let version = self.active_version()?;
+
+    let src_dir = install_dir.join("versions").join("official").join(version);
     let dst_dir = install_dir.join("active").join("bin");
 
-    let binaries = ["gk", "extractor", "goalc"].map(|binary| {
-      if cfg!(windows) {
-        format!("{binary}.exe")
-      } else {
-        binary.to_string()
-      }
-    });
-
-    for binary in &binaries {
-      if !dst_dir.join(binary).try_exists()? {
+    for entry in src_dir.read_dir()? {
+      let entry = entry?;
+      if entry.file_type()?.is_file() && !dst_dir.join(entry.file_name()).try_exists()? {
         return self.copy_active_binaries();
       }
     }
